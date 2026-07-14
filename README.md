@@ -1,5 +1,4 @@
 # Hi, I'm Amritha-SK
-Personal GitHub showcasing my learning journey in Python, machine learning and software development.
 
 
 I am a student learning Python, machine learning, and software development.
